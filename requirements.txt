@@ -1,0 +1,12 @@
+openai>=1.0.0
+langchain>=0.1.0
+langgraph>=0.0.30
+pinecone-client>=3.0.0
+sentence-transformers>=2.2.0
+rank-bm25>=0.2.2
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+pytest>=7.4.3
+httpx>=0.26.0
